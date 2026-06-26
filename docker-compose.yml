@@ -1,0 +1,17 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        # Set NPM_STRICT_SSL=false and PIP_TRUSTED_HOST="pypi.org files.pythonhosted.org"
+        # in your shell env to build behind a TLS-inspecting corporate proxy.
+        NPM_STRICT_SSL: ${NPM_STRICT_SSL:-true}
+        PIP_TRUSTED_HOST: ${PIP_TRUSTED_HOST:-}
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: backend/.env
+        required: false
+    environment:
+      STATIC_DIR: /app/static
+      CORS_ORIGINS: http://localhost:8000

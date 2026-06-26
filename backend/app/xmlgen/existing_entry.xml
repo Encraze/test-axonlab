@@ -1,0 +1,25 @@
+<contact_planning_entry>
+  <title>Follow-up visit — Praxis Zentrum Bern</title>
+  <status>open</status>
+  <priority>high</priority>
+  <responsible>
+    <user_id>U-10472</user_id>
+    <name>Thomas Keller</name>
+  </responsible>
+  <customer>
+    <customer_address_number>CUST-558031</customer_address_number>
+  </customer>
+  <contact_person>
+    <name>{{contact_person.name}}</name>
+    <email>{{contact_person.email}}</email>
+    <phone>{{contact_person.phone}}</phone>
+  </contact_person>
+  <appointment>
+    <start_datetime>2026-06-26T09:30:00+02:00</start_datetime>
+    <end_datetime>2026-06-26T10:15:00+02:00</end_datetime>
+    <type>onsite</type>
+  </appointment>
+  <agreement_date>2026-06-26</agreement_date>
+  <notes>{{contact_planning.notes}}</notes>
+  <created_at>2026-06-20T14:02:00+02:00</created_at>
+</contact_planning_entry>
